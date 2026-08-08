@@ -15,13 +15,16 @@ If the user corrects the same thing twice, it belongs here.
 <!-- exact path, exact filename, exact format. once done, never asked again.
      only things no cell can do — the config cell already makes the Drive folders, and CI
      already strips notebook output. -->
-- _none yet_
+- **`THINGIVERSE_TOKEN`** in Colab Secrets (key icon in the left sidebar → *Add new secret*,
+  name it exactly that, toggle notebook access on). The token is free from
+  thingiverse.com/developers → create an app. Never pasted into a cell, never in the repo.
+  Printables needs no credential. Instagram will need one when that source is added.
 
 ## Reference notes
 <!-- what we take from each reference, and what we deliberately don't. written once, on first
      read. if a reference could not actually be reached, say so here — never let notes written
      from prior familiarity look like a live read. -->
-- _none yet_
+- None given at onboarding. Nothing here was read from a live source.
 
 ## Conventions
 <!-- naming, ordering, anything a second person would otherwise guess at -->
@@ -29,7 +32,13 @@ If the user corrects the same thing twice, it belongs here.
 
 ## Gotchas
 <!-- surprises that cost time once and shouldn't cost it twice -->
-- _none yet_
+- **Most scraped models cannot legally be sold as prints.** Thingiverse and Printables are
+  mostly Creative Commons, and the common variants forbid commercial use. The licence field is
+  captured on the first scrape and filtered on for exactly this reason — the catalog is not a
+  free-for-all, and a part with no licence recorded is not sellable by default.
+- **Instagram blocks scraping** and its terms forbid it. Expect it to need a logged-in session
+  or a paid third-party API, and expect it to break. That is why it is last in the queue rather
+  than first — the catalog format is proven on the reliable sources before it arrives.
 
 ## Known-bad approaches
 <!-- tried, failed, don't retry. if the fix is already applied, point at where it lives. -->
